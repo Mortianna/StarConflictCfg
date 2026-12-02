@@ -71,7 +71,7 @@
 	<Extension size="2000"	credits="4000000"			goldCredits="0" />
 	<Extension size="2250"	credits="5000000"			goldCredits="0" />
 	<Extension size="2500"	credits="6000000"			goldCredits="0" />
-	<Extension size="2750"	credits="0"			goldCredits="30000" />
+	<Extension size="4000"	credits="6000000"			goldCredits="0" />
 	<!--<Extension size="3000"	credits="0"			goldCredits="60000" />	--> <!-- Данное расширение решили отложить до весны 2026 (если не будет нареканий на расширение до 2750 мест - откроем -->
 </InventoryExtensions>
 
