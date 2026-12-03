@@ -41,38 +41,7 @@
 </CreditPacks>
 
 <!-- Inventory Extensions -->
-<InventoryExtensions baseSize="50">
-	<Extension size="75"	credits="25000"				goldCredits="0" />
-	<Extension size="100"	credits="25000"				goldCredits="0" />
-	<Extension size="125"	credits="50000"				goldCredits="0" />
-	<Extension size="150"	credits="75000"				goldCredits="0" />
-	<Extension size="200"	credits="100000"			goldCredits="0" />
-	<Extension size="250"	credits="100000"			goldCredits="0" />
-	<Extension size="300"	credits="100000"			goldCredits="0" />
-	<Extension size="350"	credits="100000"			goldCredits="0" />
-	<Extension size="400"	credits="200000"			goldCredits="0" />
-	<Extension size="450"	credits="200000"			goldCredits="0" />
-	<Extension size="500"	credits="300000"			goldCredits="0" />
-	<Extension size="550"	credits="300000"			goldCredits="0" />
-	<Extension size="600"	credits="400000"			goldCredits="0" />
-	<Extension size="650"	credits="400000"			goldCredits="0" />
-	<Extension size="700"	credits="500000"			goldCredits="0" />
-	<Extension size="750"	credits="500000"			goldCredits="0" />
-	<Extension size="800"	credits="600000"			goldCredits="0" />
-	<Extension size="850"	credits="600000"			goldCredits="0" />
-	<Extension size="900"	credits="700000"			goldCredits="0" />
-	<Extension size="950"	credits="700000"			goldCredits="0" />
-	<Extension size="1000"	credits="800000"			goldCredits="0" />
-	<Extension size="1050"	credits="800000"			goldCredits="0" />
-	<Extension size="1100"	credits="900000"			goldCredits="0" />
-	<Extension size="1300"	credits="1500000"			goldCredits="0" />
-	<Extension size="1500"	credits="2000000"			goldCredits="0" />
-	<Extension size="1750"	credits="3000000"			goldCredits="0" />
-	<Extension size="2000"	credits="4000000"			goldCredits="0" />
-	<Extension size="2250"	credits="5000000"			goldCredits="0" />
-	<Extension size="2500"	credits="6000000"			goldCredits="0" />
-	<Extension size="4000"	credits="6000000"			goldCredits="0" />
-	<!--<Extension size="3000"	credits="0"			goldCredits="60000" />	--> <!-- Данное расширение решили отложить до весны 2026 (если не будет нареканий на расширение до 2750 мест - откроем -->
+<InventoryExtensions baseSize="32767">
 </InventoryExtensions>
 
 <!-- Autogen Inventory Extensions -->
