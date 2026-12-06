@@ -1,12 +1,11 @@
 This is configuration for the Star Conflict Server.
 How to append:
-1. Copy folders and files:
-
+1. Copy folders and files to the Star Conflict installation directory:
 - cloud
 - data
 - redis
 - launchRedis.bat
-to the Star Conflict installation directory.
+
 
 2. run launch_mongodb.bat
 3. run cloud\prepare_shared.bat
