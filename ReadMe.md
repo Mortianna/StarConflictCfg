@@ -1,6 +1,6 @@
 This is configuration for the Star Conflict Server.
 How to append:
-1)Copy 
+1)Copy folders and files:
 
 cloud
 data
